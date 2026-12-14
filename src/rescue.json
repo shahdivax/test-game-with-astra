@@ -1,0 +1,4 @@
+[
+ {"name":"Ona","style":"medic","title":"The last green light","start":[-12,-40],"goal":[14,-40],"ask":"My kit went through the roof. Look across the inlet for the green light. Get it back and I can keep you on your feet.","task":"Recover Ona’s trauma kit","pickup":"The seal is intact. Bring it back to Ona.","thanks":"Hold still. I’ve patched worse hulls than you. I’ll follow and treat you when your health drops.","reward":"Emergency healing"},
+ {"name":"Tavi","style":"tracker","title":"The missing pulse","start":[12,-100],"goal":[-14,-155],"ask":"A Concord sweep took my echo lens. I traced its call to the far western beach. Bring it here and I can mark the gaps in their plating.","task":"Find the echo lens","pickup":"You hear Tavi counting through the lens. Return to the eastern inlet.","thanks":"There. See that line of light? Aim through it. I’ll keep their weak points lit.","reward":"Marked targets take extra damage"}
+]

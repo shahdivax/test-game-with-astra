@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DRIFTFALL • Ilvara</title>
+  </head>
+  <body>
+    <canvas id="world"></canvas>
+    <div id="hud" hidden>
+      <div id="obj"></div><div id="way"></div><div id="side"></div><div id="petStatus"></div>
+      <div id="vitals"></div>
+      <div id="aim"></div>
+      <div id="message"></div>
+      <div id="enemy"></div>
+    </div>
+    <main class="title">
+      <svg
+        id="crest"
+        viewBox="0 0 180 90"
+        stroke="currentColor"
+        stroke-width="1.25"
+        fill="none"
+      >
+        <circle cx="90" cy="45" r="29" stroke-dasharray="40 5.553" />
+        <ellipse cx="90" cy="45" rx="66" ry="9" transform="rotate(-19 90 45)" />
+        <path
+          d="M90 1 96 36 114 45 96 51 90 89 84 51 66 45 84 36Z M90 16 92 40 102 45 92 47 90 68 88 47 78 45 88 40Z M53 40H19 M127 50H161"
+        />
+        <path
+          fill="currentColor"
+          d="M90 28 94 45 90 57 86 45Z M15 37l3 3-3 3-3-3Z M165 47l3 3-3 3-3-3Z"
+        />
+      </svg>
+      <h1>DRIFTFALL</h1>
+      <p id="status">Preparing Ilvara…</p>
+      <div id="actions"></div>
+    </main>
+    <div id="tools">
+      <button id="sound" aria-label="Mute sound">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 9H7L12 5V19L7 15H3Z" />
+          <path id="waves" d="M16 8Q20 12 16 16M19 5Q26 12 19 19" />
+        </svg></button
+      ><button id="full" aria-label="Fullscreen">
+        <svg viewBox="0 0 24 24">
+          <path d="M9 4H4V9M15 4H20V9M20 15V20H15M4 15V20H9" />
+        </svg>
+      </button>
+    </div>
+    <div id="cine" hidden>
+      <span></span><button id="skip">Skip <kbd>Space</kbd></button>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

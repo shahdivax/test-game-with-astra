@@ -1,0 +1,94 @@
+[
+  {
+    "name": "The Last Descent",
+    "x": 0,
+    "y": -12,
+    "z": 290,
+    "task": "Speak to Marr",
+    "line": "Marr  /  This manifest calls a child a transfer vessel. I signed it. Help me get her out. Take my harpoon. Cut the gold lock, leave the blue nerve intact."
+  },
+  {
+    "name": "The Unwilling Host",
+    "x": -48,
+    "y": -32,
+    "z": 217,
+    "task": "Aim at the gold lock and fire • X",
+    "line": "The child takes a breath. The reef keeps breathing after her."
+  },
+  {
+    "name": "Bass Orchard",
+    "x": -212,
+    "y": -43,
+    "z": 90,
+    "task": "Answer the bass coral",
+    "notes": [0, 2, 1]
+  },
+  {
+    "name": "Lace Shoal",
+    "x": 185,
+    "y": -18,
+    "z": 121,
+    "task": "Answer the glass coral",
+    "notes": [2, 0, 2]
+  },
+  {
+    "name": "The Sunken Organ",
+    "x": -53,
+    "y": -55,
+    "z": -78,
+    "task": "Answer the deep coral",
+    "notes": [1, 1, 0]
+  },
+  {
+    "name": "Breakfast Tomorrow",
+    "x": 132,
+    "y": -34,
+    "z": -117,
+    "task": "Listen to Eda",
+    "line": "Eda  /  Afterwake. It’s the warmth on the other pillow when somebody gets up first. I invented it yesterday.\n\nMarr  /  She died eleven years ago. A recording can't invent a word.\n\nEda  /  Will you have breakfast with me tomorrow?"
+  },
+  {
+    "name": "The Floodgate",
+    "x": -85,
+    "y": -24,
+    "z": -202,
+    "task": "Escort Marr to the gate • stay within 22 m",
+    "line": "Marr  /  The pump is inside the nave. Brace through the pull. Turn its gold vane, then swim behind it and hit the open valve."
+  },
+  {
+    "name": "Cantor Nine",
+    "x": 0,
+    "y": -36,
+    "z": -303,
+    "task": "Silence the Concord pump"
+  },
+  {
+    "name": "The Fourth Rest",
+    "x": -282,
+    "y": -29,
+    "z": -115,
+    "task": "Finish the conductor’s phrase",
+    "notes": [2, 1, 0, 3]
+  },
+  {
+    "name": "No Next of Kin",
+    "x": 277,
+    "y": -44,
+    "z": -28,
+    "task": "Restore the names on three shells"
+  },
+  {
+    "name": "Ghost Net",
+    "x": -188,
+    "y": -31,
+    "z": -245,
+    "task": "Cut the sampling net • X"
+  },
+  {
+    "name": "Guest House",
+    "x": 72,
+    "y": -17,
+    "z": 321,
+    "task": "Visit the voices at camp"
+  }
+]

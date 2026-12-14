@@ -1,0 +1,38 @@
+[
+  {
+    "name": "The Bell Orchard",
+    "side": -1,
+    "z": -40,
+    "d": 61,
+    "voice": "A ferry keeper",
+    "line": "We hung a bell for every boat that failed to come home. My son came back three winters late. His bell still rings when he walks past.",
+    "reply": "Nix  /  Two heartbeats. Same signature. One in the tree."
+  },
+  {
+    "name": "Saltglass Court",
+    "side": 1,
+    "z": -62,
+    "d": 76,
+    "voice": "A Concord archivist",
+    "line": "Patient 17 remembered the shore before we showed him a picture. He even knew where the steps were broken. Then he asked why his hands were so old.",
+    "reply": "Divax  /  They put somebody else’s childhood in him."
+  },
+  {
+    "name": "The Listening Well",
+    "side": -1,
+    "z": -118,
+    "d": 78,
+    "voice": "Anik",
+    "line": "I heard our distress call in the roots. The engineer swearing. The loose washer hitting the deck. Divax, I recorded this yesterday.",
+    "reply": "Nix  /  That timestamp is earlier than our descent."
+  },
+  {
+    "name": "The Last Mooring",
+    "side": 1,
+    "z": -155,
+    "d": 64,
+    "voice": "Ashgrave",
+    "line": "My daughter still calls me from the ward. Every morning she asks if it’s safe to wake up. Tell me which morning I should stop answering.",
+    "reply": "Divax  /  Leave this one on the recorder, Nix."
+  }
+]

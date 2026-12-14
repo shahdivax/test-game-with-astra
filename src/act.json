@@ -1,0 +1,170 @@
+{
+  "title": "Fall",
+  "items": [
+    "Nix",
+    "Power cell",
+    "Salvaged pulse rifle",
+    "Weave cuff",
+    "Antenna key"
+  ],
+  "enemies": {
+    "scout": 175,
+    "hook": 255,
+    "boss": 465
+  },
+  "quests": [
+    [
+      "Anyone Receiving?",
+      "Wake the survey drone",
+      -7,
+      1,
+      "Nix  /  Excellent landing. The ocean has agreed to keep most of the ship."
+    ],
+    [
+      "Cold start",
+      "Recover the power cell",
+      -21,
+      -2,
+      "Divax  /  Power’s good. Where’s the release?"
+    ],
+    [
+      "Cold start",
+      "Restore the cargo hatch",
+      -34,
+      2,
+      "Nix  /  Salvage claim approved. You now own one distress signal."
+    ],
+    [
+      "A small weight",
+      "Approach the Pebbleback",
+      -51,
+      0,
+      "Divax  /  That’s my footstep. How did you do that?"
+    ],
+    [
+      "A small weight",
+      "Brace the den beneath the roots",
+      -69,
+      2,
+      "Nix  /  Mica has adopted you. C calls her over. F blocks the next hit."
+    ],
+    [
+      "The pursuit",
+      "Defeat the Concord scout",
+      -91,
+      0,
+      "The Weave  /  Divax. Alive."
+    ],
+    [
+      "Through the teeth",
+      "Listen beneath the Crooked Arch",
+      -120,
+      0,
+      "Divax  /  I cut the power. If you’re still there, tap once."
+    ],
+    [
+      "Across the divide",
+      "Restore the west relay",
+      -137,
+      -5,
+      "Nix  /  One reply. It came from beneath the river."
+    ],
+    [
+      "Across the divide",
+      "Restore the east relay",
+      -151,
+      5,
+      "Nix  /  Something is hunting by vibration."
+    ],
+    [
+      "Hookjaw",
+      "Survive the ambush",
+      -170,
+      0,
+      "Divax  /  The mast. It’s still standing."
+    ],
+    [
+      "The last cable",
+      "Recover the antenna key",
+      -195,
+      -2,
+      "Nix  /  Recovery walker inbound. We’re listed as cargo."
+    ],
+    [
+      "The Bailiff",
+      "Dodge its strike, then pulse the exposed core",
+      -218,
+      0,
+      "Nix  /  The signal is yours, engineer."
+    ],
+    [
+      "Anyone Receiving?",
+      "Transmit from the mast",
+      -234,
+      0,
+      "Divax  /  Latchkey calling. Is anyone receiving?"
+    ]
+  ],
+  "closing": [
+    "Divax  /  Latchkey calling. Is anyone receiving?",
+    "[Hundreds of ferns turn toward the mast]",
+    "Senn  /  They follow that sound.",
+    "[The forest answers]"
+  ],
+  "logs": [
+    [
+      -12,
+      6,
+      "Warranty Void • 1",
+      "Repair label 01. Any survey unit recovered from salt water must be declared lost. Nix has circled “any” three times."
+    ],
+    [
+      -29,
+      -6,
+      "Warranty Void • 2",
+      "Repair label 02. Under no circumstances declare a unit lost until its location is known. Someone has drawn a small, angry triangle."
+    ],
+    [
+      -46,
+      6,
+      "Warranty Void • 3",
+      "Repair label 03. Nix filed for emancipation under a third serial number. With all three signatures we can decouple a pulse regulator."
+    ],
+    [
+      -58,
+      -6,
+      "A Small Weight • 1",
+      "A dent in a crate exactly matches the shell of the creature in the path. Its tracks turn back toward the impact."
+    ],
+    [
+      -76,
+      6,
+      "A Small Weight • 2",
+      "A dozen tiny prints lead away from a second dent. The creature held the crate up while the young ran beneath it."
+    ],
+    [
+      -103,
+      -6,
+      "A Small Weight • 3",
+      "Nix lowers a plate into the soil beside the last nest. The hill answers with a sound like rain inside a helmet."
+    ],
+    [
+      -131,
+      6,
+      "Unsent • 1",
+      "Anik recorded a lesson for his son. “Pressure travels farther through the pipe than my voice ever could.”"
+    ],
+    [
+      -158,
+      -6,
+      "Unsent • 2",
+      "“Two if you can hear me. One if you are coming home.” A child answers before he has finished speaking."
+    ],
+    [
+      -188,
+      6,
+      "Unsent • 3",
+      "The last entry has no words. Two taps, followed by a long pause. Divax lays his knuckles against the housing."
+    ]
+  ]
+}

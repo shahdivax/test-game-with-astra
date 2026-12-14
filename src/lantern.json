@@ -1,0 +1,65 @@
+[
+  {
+    "name": "The Rain Gate",
+    "x": 0,
+    "z": 211,
+    "action": "Speak to Senn",
+    "line": "Senn  /  Tell me which way he fell. Your scout. The moss has his handprint, but his footprints keep going.\n\nRead the bent leaves, the herd and the abandoned ferry. Bring me their stories in whatever order you find them."
+  },
+  {
+    "name": "Hindwater",
+    "x": -100,
+    "z": 100,
+    "action": "Listen to the herd",
+    "line": "A nursing hind stops beside a scorched patch of grass. Three heartbeats rise beneath her hooves. The smallest one belongs to the scout."
+  },
+  {
+    "name": "Glassleaf Hollow",
+    "x": 100,
+    "z": 130,
+    "action": "Lift the bent leaves",
+    "line": "The leaves uncurl in sequence. Someone carried a wounded soldier toward the nursery. The boot prints belong to a child."
+  },
+  {
+    "name": "The Rope Ferry",
+    "x": -175,
+    "z": -45,
+    "action": "Read the ferry knots",
+    "line": "Senn  /  A loop for a passenger. A closed fist for the dead. My brother tied both for the same man. The collar is calling him back."
+  },
+  {
+    "name": "The Nursery",
+    "x": 15,
+    "z": -80,
+    "action": "Choose the nursery’s fate",
+    "line": "Senn  /  The Concord collar listens through these roots. Put the lamps out and we can walk the families home by ear. Draw on them and we’ll see the supply cache. The herd will scatter."
+  },
+  {
+    "name": "Saltwind Landing",
+    "x": 155,
+    "z": -150,
+    "action": "Return the ferry map",
+    "line": "Divax  /  I could have kept a copy.\nSenn  /  You could have.\n\nShe holds the map against the sky. A thin blue vein crawls off the coast, down to the Drowned Choir."
+  },
+  {
+    "name": "Lantern Debt",
+    "x": 60,
+    "z": 20,
+    "action": "Call the lost Wicktail",
+    "line": "Two chirps. A long wait. Then a third. The little animal thinks you are its missing branch. Take it to Hindwater."
+  },
+  {
+    "name": "The Brother’s Price",
+    "x": 210,
+    "z": 40,
+    "action": "Inspect the medicine receipt",
+    "line": "Two ampoules, paid for with a nursery route. Senn’s brother left a signed confession folded round the empty glass. Who gets to hear it?"
+  },
+  {
+    "name": "Half a Nest",
+    "x": -120,
+    "z": -195,
+    "action": "Gather the stolen washers",
+    "line": "A warm nest holds six rings from the Latchkey, arranged by pitch. Return them to the steam vent at Saltwind Landing."
+  }
+]
