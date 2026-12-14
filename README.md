@@ -1,5 +1,16 @@
 # DRIFTFALL • Acts I–III playtest
 
+![The ship breaks apart over Ilvara](Breach.jpg)
+
+| Act I · Scarfall | Act II · Lanternwood | Act III · Deep Song |
+|---|---|---|
+| ![Scarfall](Scarfall.jpg) | ![Lanternwood](Lanternwood.jpg) | ![The Drowned Choir](Choir.jpg) |
+| ![Coastline](Coast.jpg) | ![Lanternwood map](BasinMap.jpg) | ![Ridge crossing](Crossing.jpg) |
+
+| Combat | Companions | Creatures |
+|---|---|---|
+| ![Pulse rifle](Pulse.jpg) | ![Divax and Mica](Mica.jpg) | ![Creature lineup](Fauna.jpg) |
+
 Open DRIFTFALL.html in a modern desktop browser with WebGL 2 and choose New Game. Keep the file in place and use the same browser profile for Continue. Local file storage policies vary. If persistence is blocked, use the development server.
 
 Move with WASD, look with mouse or arrows, sprint with Shift, jump with Space and dodge with R. E interacts, click or X sends a pulse, right click aims. V changes perspective, Q swaps shoulders, J opens the journal, P pauses. Space skips film sequences.
